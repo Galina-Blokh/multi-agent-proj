@@ -1,6 +1,6 @@
 # Multi-Agent Project
 
-> Note: This repository is a demo accompanying the presentation: https://docs.google.com/presentation/d/12de_SBABlv9wcF4AdW9z9PkxS2JA_MN3N0lKhbSzxdY/edit?usp=sharing
+> Note: This repository is a demo accompanying the [presentation](https://docs.google.com/presentation/d/12de_SBABlv9wcF4AdW9z9PkxS2JA_MN3N0lKhbSzxdY/edit?usp=sharing).
 
 Interactive multi-agent system powered by an orchestrator and several domain agents. Environment variables are loaded from a local `.env` (or `env`) file using `python-dotenv`.
 
@@ -60,25 +60,12 @@ git remote add origin https://github.com/<YOUR_USERNAME>/<REPO_NAME>.git
 git push -u origin main
 ```
 
-## Troubleshooting
-- Large files/venv accidentally committed and push rejected by GitHub:
-  - Ensure local virtual environments are ignored (the repo's `.gitignore` includes `py11/`, `.venv/`, `venv/`, `ENV/`).
-  - If already tracked, untrack them and recommit:
-    ```bash
-    git rm -r --cached py11 .venv venv ENV
-    echo -e "py11/\n.venv/\nvenv/\nENV/" >> .gitignore
-    git add .gitignore
-    git commit -m "Stop tracking local virtualenv files"
-    git push -u origin main
-    ```
-
 ## Project structure
 - `quickstart.py` — entrypoint to the interactive multi-agent CLI.
 - `.env` — local environment variables (ignored from git).
 
 ## Presentation
-This project is showcased in the following presentation:
-https://docs.google.com/presentation/d/12de_SBABlv9wcF4AdW9z9PkxS2JA_MN3N0lKhbSzxdY/edit?usp=sharing
+This project is showcased in the following [presentation](https://docs.google.com/presentation/d/12de_SBABlv9wcF4AdW9z9PkxS2JA_MN3N0lKhbSzxdY/edit?usp=sharing).
 
 ## Security
 Never share or commit your real credentials. Rotate any credentials that may have been exposed.
